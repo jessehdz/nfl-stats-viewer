@@ -7,8 +7,55 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>NFL Stats Viewer</h1>
-    <p>...Coming Soon!</p>
+    <!-- NAVBAR -->
+    <nav>
+        <span class="logo">NFL Stats Viewer</span>
+        <div class="controls">
+            <select id="season-select">
+                <option value="2024-2025-regular">2024-2025 Season</option>
+                <option value="2023-2024-regular">2023-2024 Season</option>
+                <option value="2022-2023-regular">2022-2023 Season
+            </select>
+            <select id="team-select">
+                <option value="all">All Teams</option>
+                <option value="ATL">Atlanta Falcons</option>
+                <option value="BUF">Buffalo Bills</option>
+                <option value="CHI">Chicago Bears</option>
+                <option value="CIN">Cincinnati Bengals</option>
+                <option value="CLE">Cleveland Browns</option>
+                <option value="DAL">Dallas Cowboys</option>
+                <option value="DEN">Denver Broncos</option>
+                <option value="DET">Detroit Lions</option>
+                <option value="GB">Green Bay Packers</option>
+            </select>
+        </div>
+    </nav>
+    
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- LEAGUE STANDINGS -->
+         <section id="standings-section">
+            <h2>League Standings</h2>
+            <div id="standings-container">
+                <p class="loading">Loading standings...</p>
+            </div>
+         </section>
+
+         <!-- TEAM STATS -->
+          <section id="stats-section">
+            <h2>Team Stats</h2>
+            <div id="stats-container">
+                <p class="loading">Loading team stats...</p>
+            </div>
+          </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Built by Jesse Hernández</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
